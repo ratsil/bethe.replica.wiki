@@ -1,3 +1,4 @@
 replica is a broadcast automation software.
 
-russian documentation: 
+#Documentation
+[Russian](https://github.com/ratsil/bethe.replica/wiki/ru:Home)
